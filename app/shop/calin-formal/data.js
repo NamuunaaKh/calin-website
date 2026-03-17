@@ -1,0 +1,23 @@
+
+export const PRODUCTS = [
+    { id: 2,  name: "Champagne Draped Gown",      category: "Evening Gowns",     price: 1380000, colors: ["#d4af7a", "#f5f0e8", "#c8b89a"], badge: "Bestseller" },
+    { id: 3,  name: "Midnight Velvet Gown",       category: "Evening Gowns",     price: 1450000, colors: ["#1a1a2e", "#2c1654"],            badge: null         },
+    { id: 4,  name: "Ivory Silk Gown",            category: "Evening Gowns",     price: 1320000, colors: ["#f5f0e8", "#e8ddd0"],            badge: null         },
+    { id: 5,  name: "Scarlet Sculptural Gown",    category: "Evening Gowns",     price: 1580000, colors: ["#8b1a1a", "#3d0000"],            badge: "New"        },
+    { id: 6,  name: "Noir Asymmetric Dress",      category: "Cocktail",          price: 685000,  colors: ["#0d0d0d", "#2a2a2a"],            badge: "Bestseller" },
+    { id: 7,  name: "Structured Dress",           category: "Cocktail",          price: 720000,  colors: ["#e8c4b8", "#d4a090", "#f5f0e8"], badge: "New"        },
+    { id: 8,  name: "Sapphire Wrap Dress",        category: "Cocktail",          price: 665000,  colors: ["#1e3a5f", "#0d2137"],            badge: null         },
+    { id: 9,  name: "Ivory Bow Dress",            category: "Cocktail",          price: 698000,  colors: ["#f5f0e8", "#d4af7a"],            badge: null         },
+    { id: 10, name: "Emerald Draped Dress",       category: "Cocktail",          price: 745000,  colors: ["#1a4a3a", "#0d2e24"],            badge: "New"        },
+    { id: 12, name: "Champagne Sequin Mini",      category: "Mini",              price: 525000,  colors: ["#d4af7a", "#b8963c"],            badge: "New"        },
+    { id: 13, name: "Ivory Feather Mini",         category: "Mini",              price: 598000,  colors: ["#f5f0e8", "#e8ddd0"],            badge: null         },
+    { id: 14, name: "Burgundy Mini Dress",        category: "Mini",              price: 468000,  colors: ["#4a0e1a", "#6b1428"],            badge: null         },
+    { id: 15, name: "Champagne Bias Midi",        category: "Midi",              price: 825000,  colors: ["#d4af7a", "#c8b89a", "#f5f0e8"], badge: "Bestseller" },
+    { id: 16, name: "Champagne Bias Midi",        category: "Midi",              price: 825000,  colors: ["#d4af7a", "#c8b89a", "#f5f0e8"], badge: "Bestseller" },
+    { id: 17, name: "Deep Navy Midi Dress",       category: "Midi",              price: 768000,  colors: ["#0d2137", "#1e3a5f"],            badge: null         },
+    { id: 18, name: "Plissé Midi",                category: "Midi",              price: 845000,  colors: ["#e8c4b8", "#d4a090"],            badge: "New"        },
+    { id: 19, name: "Noir Tuxedo Jumpsuit",       category: "Jumpsuits & Suits", price: 895000,  colors: ["#0d0d0d", "#1a1a1a"],            badge: "Bestseller" },
+    { id: 20, name: "Ivory Power Suit",           category: "Jumpsuits & Suits", price: 980000,  colors: ["#f5f0e8", "#e8ddd0", "#d4af7a"], badge: "New"        },
+    { id: 21, name: "Midnight Wide-Leg Jumpsuit", category: "Jumpsuits & Suits", price: 845000,  colors: ["#1a1a2e", "#0d0d1a"],            badge: null         },
+    { id: 22, name: "Champagne Blazer Set",       category: "Jumpsuits & Suits", price: 1050000, colors: ["#d4af7a", "#c8b89a"],            badge: "New"        },
+  ];
